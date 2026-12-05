@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Organisatins Schema</title>
+<title>Digitala Lappar</title>
 
 <style>
 * {
@@ -32,10 +32,10 @@ header {
 
 .note {
     position: absolute;
-    width: 120px;
-    height: 80px;
-    min-width: 100px;
-    min-height: 70px;
+    width: 220px;
+    height: 180px;
+    min-width: 150px;
+    min-height: 120px;
     padding: 12px;
     background: #fff59d;
     border-radius: 10px;
@@ -43,7 +43,7 @@ header {
     user-select: none;
     cursor: grab;
     resize: both;
-  
+    overflow: auto;
 }
 
 .note:active {
@@ -58,7 +58,7 @@ header {
 }
 
 .color-picker {
-    display: bottom;
+    display: flex;
     gap: 5px;
 }
 
@@ -204,10 +204,10 @@ function createNote(data = null) {
         data?.top || "100px";
 
     note.style.width =
-        data?.width || "120px";
+        data?.width || "220px";
 
     note.style.height =
-        data?.height || "80px";
+        data?.height || "180px";
 
     note.style.backgroundColor =
         data?.color || "#fff59d";
@@ -332,4 +332,3 @@ loadNotes();
 
 </body>
 </html>
-
